@@ -8,7 +8,7 @@
 
 local CONFIG = {
     -- Discord: Server Settings > Integrations > Webhooks > New Webhook > Copy Webhook URL
-    DISCORD_WEBHOOK = "https://discord.com/api/webhooks/REPLACE_ME/REPLACE_ME",
+    DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1587896391596904718/osK9EFcivWXe9RgaWJxHvbzB2ciU35dleaJJ-WVhkuk9zojvE8KfN6kbsR0_gwoLkAHb",
 }
 
 local HttpService = game:GetService("HttpService")
